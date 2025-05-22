@@ -88,8 +88,8 @@ try (var scope = new StructuredTaskScope.ShutdownOnFailure()) {
 ## Casos de Uso Ideales
 
 - Servidores web que manejan muchas conexiones simultáneas.
-- Aplicaciones que realizan muchas operaciones de I/O bloqueantes.
-- Procesamiento de flujos de datos donde las tareas son principalmente I/O-bound.
+- Aplicaciones que realizan muchas operaciones de E/S bloqueantes.
+- Procesamiento de flujos de datos donde las tareas son principalmente E/S-bound.
 
 ---
 
